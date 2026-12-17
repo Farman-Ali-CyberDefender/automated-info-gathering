@@ -45,16 +45,16 @@ chmod +x scripts/project.sh
 
 ## Sample Output Summary
 
-### 1. Nmap Scan (`fia.gov.pk`)
+### 1. Nmap Scan (`--')
 - **Tool:** Nmap 7.94SVN
 - **Result:** Host up (`0.038s` latency), 2 open ports detected:
   - `80/tcp` — `open` (`http`)
   - `443/tcp` — `open` (`https`)
 - **Filtered ports:** 998 TCP ports (no-response)
 
-### 2. Wafw00f Detection (`fia.gov.pk`)
+### 2. Wafw00f Detection (`--`)
 - **Tool:** WAFWOOF v2.2.0
-- **Result:** Detected **FortiWeb (Fortinet) WAF** behind `https://fia.gov.pk` (2 requests).
+- **Result:** Detected **FortiWeb (Fortinet) WAF** behind `https://-` (2 requests).
 
 ---
 
